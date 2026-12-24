@@ -13,6 +13,7 @@ with tempfile.TemporaryDirectory() as directory:
 #pragma once
 #include <cstddef>
 #include <cstdint>
+#include <cstdlib>
 #include <cstring>
 #define PROGMEM
 #define PGM_P const char *
