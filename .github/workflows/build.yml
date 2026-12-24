@@ -83,6 +83,9 @@ jobs:
       - name: Run unit tests
         run: pio test -e native
 
+      - name: Check MQTT packet parser safety
+        run: python tools/test_mqtt_packet.py
+
       - name: Check HEX parser safety
         run: python tools/test_intelhex.py
 
