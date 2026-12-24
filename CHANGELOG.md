@@ -4,6 +4,8 @@ All notable changes to this project are documented here. Entries are grouped by 
 
 ## [Unreleased]
 
+## v1.1.7 — 2026-12-24
+
 ### Fixes
 
 - A malformed MQTT message from the broker (or from someone intercepting a non-TLS MQTT connection) can no longer corrupt memory or crash the gateway.
